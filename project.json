@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "条件语句",
+  "description": "在本节中，你将学习下一个数据类型（boolean）以及它如何帮助创建根据某些条件表现不同的程序。"
+}
